@@ -42,6 +42,8 @@ Parcel lives in the menu bar. To start it at login, open Settings from the panel
 - Click an update to see its description and what's new.
 - Skip This Version hides one update until a newer version comes out.
 - Checks on a schedule, after wake and when the network comes back. On Low Data Mode, scheduled checks use cached data.
+- Settings lets you turn each source off, keep open apps running during Homebrew updates, keep old versions, and hide the menu bar count.
+- Updates itself from this repository's releases. Turn that off in Settings.
 
 ## Requirements
 
@@ -51,7 +53,7 @@ Parcel lives in the menu bar. To start it at login, open Settings from the panel
 
 ## Privacy
 
-Parcel sends no telemetry and has no account. It turns off Homebrew analytics for the commands it runs, and connects only to Homebrew, the App Store, Apple Software Update and the update feeds of apps you have installed.
+Parcel sends no telemetry and has no account. It turns off Homebrew analytics for the commands it runs, and connects only to Homebrew, the App Store, Apple Software Update, the update feeds of apps you have installed, and this repository for its own updates.
 
 ## Feedback
 
