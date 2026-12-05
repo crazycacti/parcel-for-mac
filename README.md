@@ -1,46 +1,61 @@
-# Parcel for Mac
+<p align="center">
+  <img src="docs/icon.png" alt="" width="128" height="128">
+</p>
 
-A menu bar app that lists pending updates on macOS and installs the ones it can, in the background.
+<h1 align="center">Parcel for Mac</h1>
 
-This repository holds signed and notarized builds of Parcel. The source code is not public.
+<p align="center">
+  Every pending update on your Mac in one menu bar panel, installed in the background.
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/updates-dark.png">
-  <img src="docs/updates-light.png" alt="Parcel's menu bar panel listing macOS, app, App Store and Homebrew updates" width="380">
-</picture>
+<p align="center">
+  <a href="https://github.com/crazycacti/parcel-for-mac/releases/latest">Download</a>
+</p>
 
-## Features
-
-- Checks four sources:
-  - Homebrew formulae and casks
-  - App Store apps, through `mas`
-  - macOS updates, from `softwareupdate`
-  - apps that update themselves with Sparkle
-- Installs Homebrew and App Store updates from the menu bar: everything at once, one source, or one row.
-- Asks for a password or an answer in the panel when a tool needs one, and never writes the password to the output log.
-- Warns before updating apps that are open and may quit.
-- Skip This Version hides one update until a newer version comes out.
-- Click an update to see its description and links to what's new.
-- Checks on a schedule (every 1 to 24 hours), after wake and when the network comes back. On Low Data Mode or an expensive network, scheduled checks skip the Homebrew index update and use cached appcasts.
-- Sends no telemetry and turns off Homebrew analytics for the commands it runs.
-
-## Requirements
-
-- macOS 15 or later
-- [Homebrew](https://brew.sh) for Homebrew updates
-- [mas](https://github.com/mas-cli/mas) for App Store updates; Parcel offers to install it with Homebrew
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/updates-dark.png">
+    <img src="docs/updates-light.png" alt="Parcel's menu bar panel listing macOS, app, App Store and Homebrew updates" width="380">
+  </picture>
+</p>
 
 ## Install
-
-With Homebrew:
 
 ```bash
 brew install crazycacti/tap/parcel
 ```
 
-Or download `Parcel-<version>.dmg` from the [latest release](https://github.com/crazycacti/parcel-releases/releases/latest), open it and drag Parcel to Applications.
+Or download the disk image from the [latest release](https://github.com/crazycacti/parcel-for-mac/releases/latest), open it and drag Parcel to Applications.
 
-Parcel runs in the menu bar. To start it at login, open Settings from the panel's menu and turn on Start at login.
+Parcel lives in the menu bar. To start it at login, open Settings from the panel's menu and turn on Start at login.
+
+## What it does
+
+- Checks four sources:
+  - Homebrew formulae and casks
+  - App Store apps, through [mas](https://github.com/mas-cli/mas)
+  - macOS updates
+  - apps that update themselves with Sparkle
+- Installs Homebrew and App Store updates from the panel: everything at once, one source, or one row.
+- Asks for your password or an answer in the panel when a tool needs one, and never writes the password to the output log.
+- Warns before updating apps that are open and may quit.
+- Click an update to see its description and what's new.
+- Skip This Version hides one update until a newer version comes out.
+- Checks on a schedule, after wake and when the network comes back. On Low Data Mode, scheduled checks use cached data.
+
+## Requirements
+
+- macOS 15 or later
+- [Homebrew](https://brew.sh) for Homebrew updates
+- mas for App Store updates; Parcel offers to install it
+
+## Privacy
+
+Parcel sends no telemetry and has no account. It turns off Homebrew analytics for the commands it runs, and connects only to Homebrew, the App Store, Apple Software Update and the update feeds of apps you have installed.
+
+## Feedback
+
+Found a bug or want something added? [Open an issue](https://github.com/crazycacti/parcel-for-mac/issues).
 
 ## License
 
