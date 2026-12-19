@@ -37,6 +37,7 @@ Parcel lives in the menu bar. To start it at login, open Settings from the panel
   - macOS updates
   - apps that update themselves with Sparkle
 - Installs Homebrew and App Store updates from the panel: everything at once, one source, or one row.
+- Shows the current package, how many are done and about how much time is left, based on your earlier runs.
 - Asks for your password or an answer in the panel when a tool needs one, and never writes the password to the output log.
 - Warns before updating apps that are open and may quit.
 - Click an update to see its description and what's new.
@@ -44,6 +45,13 @@ Parcel lives in the menu bar. To start it at login, open Settings from the panel
 - Checks on a schedule, after wake and when the network comes back. On Low Data Mode, scheduled checks use cached data.
 - Settings lets you turn each source off, keep open apps running during Homebrew updates, keep old versions, and hide the menu bar count.
 - Updates itself from this repository's releases. Turn that off in Settings.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/installing-dark.png">
+    <img src="docs/installing-light.png" alt="Homebrew updates installing in the panel, with a progress bar and the time remaining" width="380">
+  </picture>
+</p>
 
 ## Requirements
 
